@@ -1,6 +1,15 @@
 Welcome to the nudtpaper wiki!
 
-## 编译命令
+# 编译方法
+
+## 使用texstudio编译
+
+### 在使用biber选项时：设置默认文献工具为biber
+
+
+
+
+## 使用命令行编译
 
 注意编译命令：
 
