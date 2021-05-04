@@ -43,4 +43,72 @@ xelatex thesis.tex
 
 # 字体
 
+## 正文字体
+
+### ttf 选项
+
+这是windows下常用的字体，通常不需要下载：
+
+英文用
+```
+    \setmainfont{Times New Roman PS Std}
+    \setsansfont{Arial}
+    \setmonofont{Courier New}
+```
+
+中文用
+```
+    \setCJKmainfont[BoldFont={STZhongsong}]{SimSun}
+    \setCJKsansfont{SimHei} % Hei
+    \setCJKmonofont{FangSong} % Fangsong
+```
+
+### otf 选项
+
+英文用windows下常用的字体，通常不需要下载，中文用adobe字体，若没有则需要下载。
+
+```
+    %%%% Windows Thesis Fonts
+    \setmainfont{Times New Roman PS Std}
+    \setsansfont{Arial}
+    \setmonofont{Courier New}
+    %%%% Using Adobe Family Fonts
+    \setCJKmainfont[BoldFont={STZhongsong}]{Adobe Song Std}
+    \setCJKsansfont{Adobe Heiti Std} % Hei
+    \setCJKmonofont{Adobe Fangsong Std} % Fangsong
+```
+
+### fz 选项
+
+英文用windows下常用的字体，通常不需要下载，中文用方正字体，若没有则需要下载。
+
+```
+    %%%% Windows Thesis Fonts
+    \setmainfont{Times New Roman PS Std}
+    \setsansfont{Arial}
+    \setmonofont{Courier New}
+    %%%% Using Founder Family Fonts
+    \setCJKmainfont[BoldFont={FZYaSong-DB-GBK}]{FZShuSong_GB18030-Z01}
+    \setCJKsansfont{FZHei-B01} % Hei
+    \setCJKmonofont{FZFangSong-Z02} % fs
+```
+
+### fandol 选项
+英文用windows下常用的字体，通常不需要下载，中文用fandol字体，texlive带通常不需要下载。
+```
+    %%%% Windows Thesis Fonts
+    \setmainfont{Times New Roman PS Std}
+    \setsansfont{Arial}
+    \setmonofont{Courier New}
+    %%%% Using Fandol Family Fonts
+    \setCJKmainfont{FandolSong}
+    \setCJKsansfont{FandolHei} % Hei
+    \setCJKmonofont{FandolFang} % fs
+```
+
+上面若字体不存在，可以根据 https://github.com/liubenyuan/nudtpaper/issues/15 提示下载
+
+### 参考文献中的波浪号字体
+使用FreeSerif 比较漂亮，通常texlive自带，不需要下载，若不存在，可以根据 https://github.com/liubenyuan/nudtpaper/issues/29 提示下载。
+
 
