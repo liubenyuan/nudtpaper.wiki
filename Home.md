@@ -115,3 +115,7 @@ xelatex thesis.tex
 ## 2.2 数学字体
 
 目前使用默认的amsmath字体，texlive等发行版自带，无需下载。
+
+# 其它格式修改
+
+参考：https://github.com/liubenyuan/nudtpaper/issues/15 
