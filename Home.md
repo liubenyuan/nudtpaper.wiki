@@ -1,8 +1,10 @@
 Welcome to the nudtpaper wiki!
 
+## 编译命令
+
 注意编译命令：
 
-在使用biber选项时：三步命令
+### 在使用biber选项时：三步命令
 
 xelatex thesis.tex
 
@@ -13,7 +15,7 @@ xelatex thesis.tex
 （注意biber命令后面的文件名不需要加扩展名，如果要加也是要加bcf，比如thesis.bcf）
 
 
-不使用biber选项时：四步命令
+### 不使用biber选项时：四步命令
 
 xelatex thesis.tex
 
