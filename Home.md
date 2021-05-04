@@ -1,6 +1,6 @@
 Welcome to the nudtpaper wiki!
 
-# 1.编译方法
+# 1. 编译方法
 
 ## 1.1 使用texstudio
 
@@ -41,11 +41,11 @@ xelatex thesis.tex
 
 xelatex thesis.tex
 
-# 字体
+# 2. 字体
 
-## 正文字体
+## 2.1 正文字体
 
-### ttf 选项
+### 2.1.1 ttf 选项
 
 这是windows下常用的字体，通常不需要下载：
 
@@ -63,7 +63,7 @@ xelatex thesis.tex
     \setCJKmonofont{FangSong} % Fangsong
 ```
 
-### otf 选项
+### 2.1.2 otf 选项
 
 英文用windows下常用的字体，通常不需要下载，中文用adobe字体，若没有则需要下载。
 
@@ -78,7 +78,7 @@ xelatex thesis.tex
     \setCJKmonofont{Adobe Fangsong Std} % Fangsong
 ```
 
-### fz 选项
+### 2.1.3 fz 选项
 
 英文用windows下常用的字体，通常不需要下载，中文用方正字体，若没有则需要下载。
 
@@ -93,7 +93,7 @@ xelatex thesis.tex
     \setCJKmonofont{FZFangSong-Z02} % fs
 ```
 
-### fandol 选项
+### 2.1.4 fandol 选项
 英文用windows下常用的字体，通常不需要下载，中文用fandol字体，texlive带通常不需要下载。
 ```
     %%%% Windows Thesis Fonts
@@ -108,7 +108,10 @@ xelatex thesis.tex
 
 上面若字体不存在，可以根据 https://github.com/liubenyuan/nudtpaper/issues/15 提示下载
 
-### 参考文献中的波浪号字体
+### 2.1.5 参考文献中的波浪号字体
+
 使用FreeSerif 比较漂亮，通常texlive自带，不需要下载，若不存在，可以根据 https://github.com/liubenyuan/nudtpaper/issues/29 提示下载。
 
+## 2.2 数学字体
 
+目前使用默认的amsmath字体，texlive等发行版自带，无需下载。
